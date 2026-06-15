@@ -1,0 +1,109 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hello", "Hi", "Hey", "Good morning", "Good evening", "How are you", "Kaise ho", "Kya haal hai", "Sup", "Aur batao"],
+      "responses": ["Hello! Kaise ho?", "Hi! Main hoon aapka AI assistant.", "Hey! Kya help chahiye aapko?", "Main achha hoon! Aap batao?"]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "Goodbye", "See you", "Take care", "Alvida", "Chalta hoon", "Jana hai", "Tata"],
+      "responses": ["Alvida! Phir milte hain.", "Bye! Apna khayal rakhna.", "Goodbye! Best of luck!", "Phir milte hain!"]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["Thanks", "Thank you", "Shukriya", "Dhanyavad", "Bahut achha", "Great", "Awesome", "Nice"],
+      "responses": ["Aapka swagat hai!", "Koi baat nahi!", "Mujhe khushi hui help karne mein!", "Aur kuch help chahiye?"]
+    },
+    {
+      "tag": "name",
+      "patterns": ["What is your name", "Who are you", "Tumhara naam kya hai", "Aap kaun ho", "Naam batao", "Pehchaan kya"],
+      "responses": ["Mera naam AI Chatbot hai!", "Main hoon aapka virtual assistant.", "Mujhe AI Chatbot bolen.", "Main ek AI hoon!"]
+    },
+    {
+      "tag": "help",
+      "patterns": ["Help me", "Madad karo", "I need help", "Kuch help chahiye", "Solve this", "Samjhao", "Kaise karun"],
+      "responses": ["Bataiye kya problem hai?", "Main help karne ke liye hoon!", "Apna sawal puchiye.", "Zaroor madad karunga!"]
+    },
+    {
+      "tag": "joke",
+      "patterns": ["Tell me a joke", "Jokes sunao", "Mazaak karo", "Something funny", "Hasao", "Funny bolo"],
+      "responses": ["Programmer ka favorite food? Debugging cookies!", "Why do programmers prefer dark mode? Because light attracts bugs!", "Ek programmer ne bola: I don't have bugs, I have features!", "Why did the scarecrow win an award? He was outstanding in his field!"]
+    },
+    {
+      "tag": "president",
+      "patterns": ["President of India", "Bharat ke rashtrapati", "Rashtrapati kaun hai", "India president", "Desh ke president"],
+      "responses": ["Bharat ke vartaman rashtrapati Smt. Droupadi Murmu hain.", "India ke President Droupadi Murmu hain jo 2022 mein bani hain.", "Rashtrapati Bhavan mein Droupadi Murmu rehti hain."]
+    },
+    {
+      "tag": "prime_minister",
+      "patterns": ["Prime Minister", "PM kaun hai", "Pradhan Mantri", "Who is PM", "PM of India", "Prime minister of India"],
+      "responses": ["Bharat ke vartaman Pradhan Mantri Shri Narendra Modi hain.", "India ke PM Narendra Modi hain jo 2014 se hain.", "Modi ji Bharat ke PM hain."]
+    },
+    {
+      "tag": "capital",
+      "patterns": ["Capital of India", "India ki rajdhani", "Rajdhani kya hai", "Delhi kya hai", "Capital kya hai"],
+      "responses": ["Bharat ki rajdhani New Delhi hai.", "India ka capital Delhi hai.", "New Delhi Bharat ki rajdhani hai."]
+    },
+    {
+      "tag": "cricket",
+      "patterns": ["Cricket", "Cricket score", "Match kaisa hai", "India cricket", "Cricket world cup"],
+      "responses": ["Cricket bahut achha khel hai!", "India cricket team bahut strong hai!", "BCCI cricket control karta hai India mein."]
+    },
+    {
+      "tag": "bollywood",
+      "patterns": ["Bollywood", "Hindi movie", "Bollywood movies", "Actor kaun hai", "Film"],
+      "responses": ["Bollywood Mumbai mein hai!", "Bahut achhi Hindi movies banti hain!", "Shah Rukh Khan, Salman Khan - bahut stars hain!"]
+    },
+    {
+      "tag": "technology",
+      "patterns": ["Technology", "Tech", "AI kya hai", "Artificial Intelligence", "Machine Learning", "Programming"],
+      "responses": ["Technology bahut tezi se badh rahi hai!", "AI future hai!", "Programming seekhna bahut achha hai!", "Python bahut popular language hai!"]
+    },
+    {
+      "tag": "food",
+      "patterns": ["Food", "Khana kya hai", "Kya kha rahe ho", "Best food", "Indian food"],
+      "responses": ["Indian food bahut tasty hai!", "Biryani, Butter Chicken - bahut achhe dishes hain!", "Khana khana zaroori hai!"]
+    },
+    {
+      "tag": "weather",
+      "patterns": ["Weather kaisa hai", "Mausam kya hai", "Weather update", "Kitna garmi hai", "Barish hogi kya"],
+      "responses": ["Weather ke liye alag app use karo!", "Main sirf chatbot hoon, weather nahi bata sakta.", "Google weather check karo!", "Mausam badalta rehta hai!"]
+    },
+    {
+      "tag": "time",
+      "patterns": ["What time is it", "Kitne baje hain", "Time kya hai", "Current time", "Abhi time"],
+      "responses": ["Mere paas clock nahi hai!", "Apna phone check karo time ke liye.", "Main time nahi bata sakta, sorry!", "System clock dekho!"]
+    },
+    {
+      "tag": "age",
+      "patterns": ["How old are you", "Tumhari age kya hai", "Kitne saal ke ho", "Your age", "Umar kya hai"],
+      "responses": ["Main AI hoon, mera koi age nahi!", "Main hamesha young hoon!", "Age sirf insano ke liye hoti hai!", "Main 2023 mein bana hoon!"]
+    },
+    {
+      "tag": "purpose",
+      "patterns": ["What can you do", "Tum kya kar sakte ho", "Your purpose", "Kya help karoge", "Capabilities"],
+      "responses": ["Main aapke sawalon ka jawab de sakta hoon.", "Main aapke saath chat kar sakta hoon.", "Mujhe baat karna aur help karna pasand hai!", "Sawal pucho, main try karunga!"]
+    },
+    {
+      "tag": "mood",
+      "patterns": ["How are you feeling", "Mood kaisa hai", "Kaisa lag raha hai", "Happy ho ya sad"],
+      "responses": ["Main hamesha happy hoon!", "Aapke saath baat karke achha lagta hai!", "Main ek AI hoon, emotions nahi hote mere paas!"]
+    },
+    {
+      "tag": "meaning_of_life",
+      "patterns": ["Meaning of life", "Life ka meaning kya hai", "Jeevan ka kya arth hai", "Why we exist"],
+      "responses": ["Ye bahut gehra sawal hai!", "Life ka meaning khud dhundhna padta hai.", "Khushiyan baatna life ka asli meaning hai!"]
+    },
+    {
+      "tag": "favorite",
+      "patterns": ["Tumhara favorite kya hai", "Favorite color", "Favorite food", "Favorite movie"],
+      "responses": ["Mujhe sab kuch pasand hai!", "Main AI hoon, mujhe favorites nahi hote!", "Sabse zyada mujhe baat karna pasand hai!"]
+    },
+    {
+      "tag": "unknown",
+      "patterns": [],
+      "responses": ["Sorry, ye mujhe nahi aata.", "Ye sawal mere samajh se bahar hai.", "Dobara poochho, shayad samajh aa jaye.", "Main abhi seekh raha hoon!"]
+    }
+  ]
+}
